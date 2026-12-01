@@ -229,14 +229,14 @@ figure.pf,figure.kf{margin:0}
 
 html.gated,html.gated body{overflow:hidden;background:#2b2725}
 html.gated body>*:not(#gate){visibility:hidden}
-#gate{min-height:100vh;min-height:100lvh}
+
 html.ungated #gate{display:none}
-#gate{position:fixed;inset:0;z-index:100;background:#2b2725;transition:opacity .6s ease}
+#gate{position:fixed;top:0;left:0;right:0;bottom:auto;height:100vh;height:100svh;z-index:100;background:#2b2725;transition:opacity .6s ease}
 #gate.out{opacity:0;pointer-events:none}
 #gate .g-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%}
 #gate::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,15,12,.08) 0%,rgba(20,15,12,.12) 30%,rgba(20,15,12,.6) 56%,rgba(20,15,12,.86) 100%)}
 #gate .g-c{text-shadow:0 1px 20px rgba(0,0,0,.3)}
-#gate .g-c{position:absolute;left:0;right:0;bottom:max(9vh,40px);z-index:1;color:#fff;text-align:center;padding:0 36px}
+#gate .g-c{position:absolute;left:0;right:0;bottom:calc(max(7svh,28px) + env(safe-area-inset-bottom,0px) + 56px);z-index:1;color:#fff;text-align:center;padding:0 36px}
 #gate .g-ar{font-family:"Amiri",serif;font-size:17px;opacity:.88;line-height:1}
 #gate h1{font-weight:300;font-size:clamp(60px,8vw,104px);line-height:1;margin:calc(12px + .135em) 0 calc(10px - .135em);color:#fff;white-space:nowrap}
 #gate .g-d{font-size:17px;opacity:.88;letter-spacing:.04em}
